@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>A Little Surprise ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Floating Hearts -->
+    <div class="floating-hearts">
+        <span>❤️</span>
+        <span>💕</span>
+        <span>💗</span>
+        <span>💖</span>
+        <span>💞</span>
+        <span>❤️</span>
+    </div>
+
+
+    <main class="container">
+
+        <!-- =========================
+             WELCOME SCREEN
+        ========================== -->
+
+        <section id="welcome" class="screen active">
+
+            <div class="envelope">💌</div>
+
+            <p class="small-text">
+                Someone has a little surprise for you...
+            </p>
+
+            <h1>
+                Hey You ❤️
+            </h1>
+
+            <p class="intro">
+                I made this little corner of the internet
+                just for you.
+            </p>
+
+            <button class="main-btn"
+                onclick="startSurprise()">
+
+                Open My Surprise 💌
+
+            </button>
+
+        </section>
+
+
+        <!-- =========================
+             QUESTION SCREEN
+        ========================== -->
+
+        <section id="questionScreen"
+            class="screen">
+
+            <div class="question-number"
+                id="questionNumber">
+            </div>
+
+            <div class="question-icon">
+                💭
+            </div>
+
+            <h2 id="questionText">
+            </h2>
+
+
+            <!-- Typing Question -->
+
+            <div id="typingArea">
+
+                <textarea
+                    id="answer"
+                    placeholder="Type your answer here... ❤️">
+                </textarea>
+
+                <button class="main-btn"
+                    onclick="nextQuestion()">
+
+                    Next ❤️
+
+                </button>
+
+            </div>
+
+
+            <!-- Yes / No Question -->
+
+            <div id="choiceArea"
+                class="choice-area">
+
+                <button
+                    class="yes-btn"
+                    onclick="yesAnswer()">
+
+                    YES ❤️
+
+                </button>
+
+                <button
+                    id="noBtn"
+                    class="no-btn"
+                    onmouseover="moveNoButton()"
+                    onclick="moveNoButton()">
+
+                    NO 🙈
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             FINAL SCREEN
+        ========================== -->
+
+        <section id="finalScreen"
+            class="screen">
+
+            <div class="celebration">
+                🎉 ✨ 💖 ✨ 🎉
+            </div>
+
+            <h1 class="congrats">
+                CONGRATULATIONS!
+            </h1>
+
+            <p class="final-subtitle">
+                You made it till the end ❤️
+            </p>
+
+
+            <div class="final-message">
+
+                <p>
+                    So... here is the little thing
+                    I actually wanted to tell you. ❤️
+                </p>
+
+                <p>
+                    You have become such a special part
+                    of my life that sometimes even the
+                    smallest moments with you become
+                    memories I want to keep forever.
+                </p>
+
+                <p>
+                    Thank you for all the smiles,
+                    conversations, silly moments,
+                    little arguments, and all those
+                    moments that somehow became
+                    special because they were with you.
+                </p>
+
+                <p>
+                    I don't know what the future will
+                    look like, but I know that I am
+                    grateful for every beautiful memory
+                    we have created together.
+                </p>
+
+                <p>
+                    And if you ever forget how special
+                    you are, I hope you remember this
+                    little website I made just for you. 💕
+                </p>
+
+                <p class="big-love">
+                    You are genuinely special to me. ❤️
+                </p>
+
+            </div>
+
+            <div class="heart-big">
+                ❤️
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Confetti container -->
+    <div id="confetti"></div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
